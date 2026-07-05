@@ -1,0 +1,81 @@
+
+*{
+margin: 0;
+padding: 0;
+
+}
+
+
+
+
+.bg1{
+    background: linear-gradient(oklch(70.5% .213 47.604),oklch(63.7% .237 25.331));
+}.w-12{
+    width: calc(.25rem*12);
+}
+.h-12{
+   height: calc(.25rem*12);
+}
+.w-10{
+   width: calc(.25rem*10);
+}
+.h-10{
+   height: calc(.25rem*10);
+}
+.text-sm{
+    font-size: 14px;
+}
+li:hover i{
+    color:oklch(64.6% .222 41.116) ;
+    transition: all 1s;
+
+}
+li:hover span{
+     color:oklch(64.6% .222 41.116) ;
+      transition: all 1s;
+}
+nav li span{
+    font-size: 16px;
+    color:oklch(44.6% .03 256.802); 
+    font-weight: 400;
+}
+main{
+    background-color: #FFFBEA;
+}
+.star{
+   top: 1.1875rem;
+    left: 1.625rem; 
+    background-color: white;
+}
+.star2{
+  bottom: 1.1875rem;
+    left: 1.625rem; 
+    background-color: white;
+    width: 90% !important;
+}
+.bg2{
+    background-color: #DBFCE7;
+    color: oklch(0.527 0.154 150.069);
+}
+.bg3{
+    background-color: #DBEAFE;
+    color: oklch(0.488 0.243 264.376);
+}
+.color1{
+    color: #F54900;
+}
+.bg4{
+    background-color: #FFEDD4;
+}
+  #myTab .nav-link{
+    color: #F87B45;
+}
+ #myTab .nav-link:hover {
+    color: black;
+}
+ #myTab .nav-link:hover i{
+    color: black;
+}
+.border10{
+    border-bottom: 1px black solid;
+}
